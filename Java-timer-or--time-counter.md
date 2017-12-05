@@ -29,4 +29,4 @@ Stop the timer:
 timer.stop();
 
 
-
+![Timer UI](https://github.com/Md-MamunAbdulKayum/Java-Timer-Time-Counter/blob/master/timer.PNG)
